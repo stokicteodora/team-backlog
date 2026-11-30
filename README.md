@@ -3,7 +3,7 @@
 
 | Punkt | Inhalt |
 |---|---|
-| Teamname | Team RSA: Rezept-Sammel-App|
+| Teamname | RSA: Rezept-Sammel-App|
 | Teammitglieder | Margo, Teodora, Kaylee, Naima |
 | Product Owner | Margo |
 | Scrum Master | Teodora |
