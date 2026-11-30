@@ -3,9 +3,9 @@
 
 | Punkt | Inhalt |
 |---|---|
-| Teamname | Team Rezeptfreunde |
+| Teamname | Team RSA: Rezept-Sammel-App|
 | Teammitglieder | Margo, Teodora, Kaylee, Naima |
 | Product Owner | Margo |
 | Scrum Master | Teodora |
-| Produktname | Rezept-App |
+| Produktname | Rezeptjournal |
 | Zielgruppe | Privatpersonen, die ihre eigenen Rezepte an einem Ort sammeln, ordnen und schnell wiederfinden möchten |
