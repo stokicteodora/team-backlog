@@ -4,8 +4,8 @@
 | Punkt | Inhalt |
 |---|---|
 | Teamname | RSA: Rezept-Sammel-App|
-| Teammitglieder | Margo, Teodora, Kaylee, Naima |
-| Product Owner | Margo |
+| Teammitglieder | Margarita, Teodora, Kaylee, Naima |
+| Product Owner | Margarita |
 | Scrum Master | Teodora |
 | Produktname | Rezeptjournal |
 | Zielgruppe | Privatpersonen, die ihre eigenen Rezepte an einem Ort sammeln, ordnen und schnell wiederfinden möchten |
