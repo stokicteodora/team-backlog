@@ -95,7 +95,7 @@ Das erste Produktinkrement entsteht in Sprint 1: Ein Benutzer kann ein neues Rez
 | US18 Registrierung | Should | 3 | [Ja/Nein] | |
 | US19 Anmeldung mit E-Mail und Passwort | Should | 3 | [Ja/Nein] | Abhängig von US18 |
 | US20 Passwort zurücksetzen | Could | 3 | [Ja/Nein] | |
-| US21 Lieblingsrezepte markieren | Could | offen | [Ja/Nein] | Story Points noch zu schätzen |
+| US21 Lieblingsrezepte markieren | Could | 3 | [Ja/Nein] | Story Points noch zu schätzen |
 ---
 
 ## 4. Sprint-Dokumentation
