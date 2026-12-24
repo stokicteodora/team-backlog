@@ -75,27 +75,147 @@ Das erste Produktinkrement entsteht in Sprint 1: Ein Benutzer kann ein neues Rez
 
 | User Story | Priorität | Story Points | Akzeptanzkriterien vorhanden? | Bemerkung |
 |---|---|---|---|---|
-| US01 Rezeptübersicht anzeigen | Must | 3 | [Ja/Nein] | Übersicht als Startseite |
-| US02 Rezepte nach Kategorie sortieren | Should | 3 | [Ja/Nein] | Abhängig von US13 |
-| US03 Rezepte suchen | Should | 2 | [Ja/Nein] | |
-| US04 Neues Rezept hinzufügen | Must | 3 | [Ja/Nein] | Grundlage für US05–US13 |
-| US05 Rezeptnamen eingeben | Must | 1 | [Ja/Nein] | |
-| US06 Rezeptbild hinzufügen | Should | 3 | [Ja/Nein] | Aufwändig (Upload/Speicherung), in Sprint 1 umgesetzt |
-| US07 Kochzeit erfassen | Must | 1 | [Ja/Nein] | |
-| US08 Schwierigkeitsgrad wählen | Should | 2 | [Ja/Nein] | einfach / mittel / schwierig |
-| US09 Portionenanzahl erfassen | Should | 1 | [Ja/Nein] | |
-| US10 Rezeptbeschreibung schreiben | Should | 1 | [Ja/Nein] | |
-| US11 Zutaten erfassen | Must | 3 | [Ja/Nein] | |
-| US12 Zubereitungsschritte erfassen | Must | 3 | [Ja/Nein] | |
-| US13 Rezept einer Kategorie zuordnen | Should | 2 | [Ja/Nein] | Voraussetzung für US02 |
-| US14 Rezept bearbeiten | Must | 3 | [Ja/Nein] | |
-| US15 Rezept löschen | Must | 2 | [Ja/Nein] | |
-| US16 Löschen bestätigen | Should | 2 | [Ja/Nein] | Gehört zu US15 |
-| US17 Rezeptdetails ansehen | Must | 2 | [Ja/Nein] | |
-| US18 Registrierung | Should | 3 | [Ja/Nein] | |
-| US19 Anmeldung mit E-Mail und Passwort | Should | 3 | [Ja/Nein] | Abhängig von US18 |
-| US20 Passwort zurücksetzen | Could | 3 | [Ja/Nein] | |
-| US21 Lieblingsrezepte markieren | Could | 3 | [Ja/Nein] | Story Points noch zu schätzen |
+| US01 Rezeptübersicht anzeigen | Must | 3 | Ja | Übersicht als Startseite |
+| US02 Rezepte nach Kategorie sortieren | Should | 3 | Ja | Abhängig von US13 |
+| US03 Rezepte suchen | Should | 2 | Ja | |
+| US04 Neues Rezept hinzufügen | Must | 3 | Ja | Grundlage für US05–US13 |
+| US05 Rezeptnamen eingeben | Must | 1 | Ja | |
+| US06 Rezeptbild hinzufügen | Should | 3 | Ja | Aufwändig (Upload/Speicherung), in Sprint 1 umgesetzt |
+| US07 Kochzeit erfassen | Must | 1 | Ja | |
+| US08 Schwierigkeitsgrad wählen | Should | 2 | Ja | einfach / mittel / schwierig |
+| US09 Portionenanzahl erfassen | Should | 1 | Ja | |
+| US10 Rezeptbeschreibung schreiben | Should | 1 | Ja | |
+| US11 Zutaten erfassen | Must | 3 | Ja | |
+| US12 Zubereitungsschritte erfassen | Must | 3 | Ja | |
+| US13 Rezept einer Kategorie zuordnen | Should | 2 | Ja | Voraussetzung für US02 |
+| US14 Rezept bearbeiten | Must | 3 | Ja | |
+| US15 Rezept löschen | Must | 2 | Ja | |
+| US16 Löschen bestätigen | Should | 2 | Ja | Gehört zu US15 |
+| US17 Rezeptdetails ansehen | Must | 2 | Ja | |
+| US18 Registrierung | Should | 3 | Ja | |
+| US19 Anmeldung mit E-Mail und Passwort | Should | 3 | Ja | Abhängig von US18 |
+| US20 Passwort zurücksetzen | Could | 3 | Ja | |
+| US21 Lieblingsrezepte markieren | Could | 3 | Ja | Story Points noch zu schätzen |
+
+---
+
+### Akzeptanzkriterien
+
+**US01 Rezeptübersicht anzeigen**
+- Die Rezeptübersicht ist die Startseite.
+- Jedes gespeicherte Rezept erscheint als Karte mit seinem Namen und den erfassten Angaben.
+- Rezepte ohne Bild zeigen einen Platzhalter.
+- Gibt es noch kein Rezept, erscheint der Hinweis "Noch keine Rezepte vorhanden."
+- Die Rezepte bleiben nach dem Neuladen der Seite sichtbar.
+
+**US02 Rezepte nach Kategorie sortieren**
+- In der Übersicht kann eine Kategorie ausgewählt werden.
+- Es werden nur Rezepte der gewählten Kategorie angezeigt.
+- Es gibt eine Auswahl, mit der wieder alle Rezepte angezeigt werden.
+- Gibt es in der Kategorie kein Rezept, erscheint ein Hinweis.
+
+**US03 Rezepte suchen**
+- In der Übersicht gibt es ein Suchfeld.
+- Es werden nur Rezepte angezeigt, deren Name den Suchbegriff enthält.
+- Gross- und Kleinschreibung spielen keine Rolle.
+- Bei einem leeren Suchfeld werden alle Rezepte angezeigt.
+- Gibt es keinen Treffer, erscheint ein Hinweis.
+
+**US04 Neues Rezept hinzufügen**
+- Auf der Startseite gibt es den Button "Neues Rezept", der das Formular öffnet.
+- Das Formular hat die Buttons "Speichern" und "Abbrechen".
+- Nach "Speichern" erscheint das Rezept in der Übersicht und bleibt nach dem Neuladen erhalten.
+- "Abbrechen" führt zurück zur Übersicht, ohne etwas zu speichern, und leert das Formular.
+
+**US05 Rezeptnamen eingeben**
+- Das Formular hat ein Feld "Rezeptname".
+- Der Name ist ein Pflichtfeld, ohne Name lässt sich das Rezept nicht speichern.
+- Der Name erscheint auf der Rezeptkarte.
+
+**US06 Rezeptbild hinzufügen**
+- Im Formular kann eine Bilddatei ausgewählt werden.
+- Das Bild ist optional, ohne Bild lässt sich das Rezept trotzdem speichern.
+- Das Bild wird mit dem Rezept gespeichert und auf der Karte angezeigt.
+- Ist das Bild zu gross oder keine Bilddatei, erscheint eine Meldung und das Bild wird nicht übernommen.
+
+**US07 Kochzeit erfassen**
+- Das Formular hat ein Feld für die Kochzeit in Minuten.
+- Es werden nur positive ganze Zahlen akzeptiert.
+- Die Kochzeit erscheint auf der Rezeptkarte, zum Beispiel "30 Min.".
+
+**US08 Schwierigkeitsgrad wählen**
+- Im Formular gibt es eine Auswahl mit "einfach", "mittel" und "schwierig".
+- Es kann genau ein Schwierigkeitsgrad gewählt werden.
+- Der gewählte Schwierigkeitsgrad wird gespeichert und beim Rezept angezeigt.
+
+**US09 Portionenanzahl erfassen**
+- Das Formular hat ein Feld "Portionen", das ein Pflichtfeld ist.
+- Es werden nur positive ganze Zahlen akzeptiert, sonst erscheint die Meldung "Bitte gib eine positive ganze Zahl ein."
+- Die Portionenanzahl erscheint auf der Rezeptkarte.
+
+**US10 Rezeptbeschreibung schreiben**
+- Das Formular hat ein mehrzeiliges Feld "Rezeptbeschreibung".
+- Die Beschreibung ist optional.
+- Die Beschreibung erscheint auf der Rezeptkarte.
+
+**US11 Zutaten erfassen**
+- Mit "+ Zutat hinzufügen" kann eine weitere Zeile mit Menge und Zutat eingefügt werden.
+- Eine Zutat kann mit "Entfernen" wieder gelöscht werden.
+- Zeilen ohne Zutatennamen werden nicht gespeichert.
+- Die Zutaten werden zusammen mit dem Rezept gespeichert.
+
+**US12 Zubereitungsschritte erfassen**
+- Mit "+ Schritt hinzufügen" kann ein weiterer Schritt eingefügt werden.
+- Ein Schritt kann entfernt und mit den Pfeilen nach oben und unten verschoben werden.
+- Leere Schritte werden nicht gespeichert.
+- Die Schritte werden in der gewählten Reihenfolge mit dem Rezept gespeichert.
+
+**US13 Rezept einer Kategorie zuordnen**
+- Das Formular hat eine Auswahlliste "Kategorie" mit Dessert, Hauptgericht und Vorspeise.
+- Die Kategorie ist ein Pflichtfeld.
+- Die Kategorie erscheint auf der Rezeptkarte.
+
+**US14 Rezept bearbeiten**
+- Jedes Rezept hat einen Button "Bearbeiten".
+- Das Formular öffnet sich mit den bisherigen Angaben des Rezepts.
+- Nach "Speichern" sind die Änderungen sichtbar, und es entsteht kein doppeltes Rezept.
+- "Abbrechen" verwirft die Änderungen.
+
+**US15 Rezept löschen**
+- Jedes Rezept hat einen Button "Löschen".
+- Nach dem Löschen erscheint das Rezept nicht mehr in der Übersicht, auch nicht nach dem Neuladen.
+- Die anderen Rezepte bleiben unverändert.
+
+**US16 Löschen bestätigen**
+- Vor dem Löschen erscheint eine Rückfrage.
+- Bei "Abbrechen" bleibt das Rezept erhalten.
+- Nur nach einer Bestätigung wird das Rezept gelöscht.
+
+**US17 Rezeptdetails ansehen**
+- Ein Klick auf eine Rezeptkarte öffnet die Detailansicht.
+- Die Detailansicht zeigt alle erfassten Angaben: Name, Bild, Kategorie, Kochzeit, Portionen, Beschreibung, Zutaten mit Menge und Zubereitungsschritte in der richtigen Reihenfolge.
+- Ein Button führt zurück zur Übersicht.
+
+**US18 Registrierung**
+- Das Registrierungsformular hat die Felder E-Mail und Passwort.
+- Bei einer ungültigen E-Mail oder einem zu kurzen Passwort (weniger als 8 Zeichen) erscheint eine Fehlermeldung.
+- Ist die E-Mail schon registriert, erscheint ein Hinweis.
+- Nach der erfolgreichen Registrierung ist das Konto angelegt.
+
+**US19 Anmeldung mit E-Mail und Passwort**
+- Man kann sich mit der registrierten E-Mail und dem Passwort anmelden.
+- Bei falschen Angaben erscheint eine Fehlermeldung.
+- Nach der Anmeldung sieht man die eigenen Rezepte.
+
+**US20 Passwort zurücksetzen**
+- Auf der Anmeldeseite gibt es den Link "Passwort vergessen".
+- Nach Eingabe der E-Mail erscheint ein Hinweis, wie es weitergeht.
+- Mit dem neuen Passwort ist die Anmeldung möglich, mit dem alten nicht mehr.
+
+**US21 Lieblingsrezepte markieren**
+- Jedes Rezept hat einen Button, um es als Liebling zu markieren.
+- Die Markierung ist sichtbar und bleibt nach dem Neuladen erhalten.
+- Die Markierung kann wieder entfernt werden.
 ---
 
 ## 4. Sprint-Dokumentation
