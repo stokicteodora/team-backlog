@@ -235,9 +235,9 @@ Das erste Produktinkrement entsteht in Sprint 1: Ein Benutzer kann ein neues Rez
 |---|---|
 | Sprintziel | Ein Benutzer kann ein neues Rezept mit allen Grundangaben (Name, Bild, Kochzeit, Portionen, Beschreibung, Kategorie, Zutaten, Zubereitung) erstellen und in einer Rezeptübersicht sehen. |
 | ausgewählte User Stories | US01, US04 (Teodora); US05, US06, US07 (Margarita); US09, US10, US13 (Naima); US11, US12 (Kaylee) |
-| Review-Ergebnis |  |
-| Retro-Erkenntnis |  |
-| Verbesserungsmassnahme für Sprint 2 | |
+| Review-Ergebnis |Wir haben alle User Stories geschafft, die wir für Sprint 1 geplant hatten. Man kann jetzt auf unserer Webseite Rezepte erstellen und sieht sie in der Übersicht. Uns ist aufgefallen, dass wir uns beim Fettgedruckten im Formular nicht alle einig waren. "Zutaten" und "Zubereitungsschritte" sind fett, andere Feldnamen wie "Kategorie" aber nicht. Das passen wir im nächsten Sprint noch an, damit es einheitlich ist. |
+| Retro-Erkenntnis | In den Dailys haben wir regelmässig miteinander gesprochen, bei der eigentlichen Arbeit danach aber zu wenig kommuniziert. Änderungen und Probleme wurden oft nicht oder zu spät im Team besprochen. Ausserdem wurde uns klar, dass nicht alle im Team den Git-Ablauf (Branches, Pull Requests, Merge) gleich gut verstehen und wir ihn nicht einheitlich anwenden. |
+| Verbesserungsmassnahme für Sprint 2 | Margarita schreibt für Sprint 2 klare Regeln für den Git-Ablauf, die für alle gelten. Zusätzlich kommunizieren wir auch während der Arbeit, nicht nur in den Dailys. |
 
 ### Sprint 2
 
