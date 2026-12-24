@@ -216,6 +216,15 @@ Das erste Produktinkrement entsteht in Sprint 1: Ein Benutzer kann ein neues Rez
 - Jedes Rezept hat einen Button, um es als Liebling zu markieren.
 - Die Markierung ist sichtbar und bleibt nach dem Neuladen erhalten.
 - Die Markierung kann wieder entfernt werden.
+
+> Zusätzlich zu den Akzeptanzkriterien muss für **jede User Story** Folgendes erfüllt sein:
+>
+> - Eine andere Person hat den Code geprüft und nötige Anpassungen sind erfolgt.
+> - Alle Funktionen sind getestet und haben keine kritischen Fehler.
+> - Die Änderungen sowie die durchgeführten Tests und deren Ergebnisse sind dokumentiert.
+>
+> Erst dann gilt eine User Story als erledigt.
+
 ---
 
 ## 4. Sprint-Dokumentation
@@ -271,7 +280,7 @@ Das erste Produktinkrement entsteht in Sprint 1: Ein Benutzer kann ein neues Rez
 | Sprint 1: 07.12.2026 | Hilfe bei der Projektstruktur und der Technologieauswahl | Bitte um Unterstützung beim Erstellen der Projektstruktur und bei der Auswahl passender Technologien für die Rezept-App | Vorschlag für eine einfache Ordnerstruktur (`index.html`, `css/style.css`, `js/main.js`, `package.json`, `.gitignore`, `README.md`) und für die Technologien HTML, CSS, JavaScript und npm | Die Projektstruktur des Ordners Rezeptjournal mit `css/`, `js/`, `index.html`, `.gitignore`, `package.json` und `README.md` sowie die Technologien HTML, CSS, JavaScript und npm | Grössere Frameworks und eine aufwändigere Ordnerstruktur, weil sie für den Umfang von zwei Sprints zu komplex gewesen wären | Wir haben die Vorschläge geprüft und die Struktur und Technologien selbst festgelegt. |
 | Sprint 1: 07.12.2026 | Das gesamte README wurde mit KI geschrieben | Bitte um Erstellung des README für das Projekt | Fertiger README-Text mit Projektbeschreibung, Funktionen, Startanleitung und Git-Regeln. | Der Aufbau und der grösste Teil des Textes | Angaben, die nicht zu unserem Projektstand passten, wurden gekürzt oder angepasst | Wir haben den Text kontrolliert und an unser Projekt angepasst. |
 | Sprint 1: 07.12.2026 | Git-Problem lösen | Teodoras Änderungen wurden gepusht, aber nicht in `develop` gemergt, daher waren sie nach `git pull origin develop` nicht sichtbar | Erklärung, dass `git pull origin develop` nur den Stand von `develop` holt und ungemergte Branches nicht enthält; Lösung: Branch in `develop` mergen | Vorgehen zum Mergen des Branches in `develop` und anschliessend erneut `git pull origin develop` | Nichts, die Erklärung war direkt anwendbar | Problem wurde mit Hilfe der KI gelöst, den Merge haben wir selbst durchgeführt. |
-| Sprint 2: 07.12.2026 | Akzeptanzkriterien schreiben | Bitte um Akzeptanzkriterien für alle User Stories | Fertige Kriterien für US01 bis US21 | Die Kriterien für alle User Stories, die wir ins Product Backlog aufgenommen haben | Zu aufwendige Kriterien, die zu viel Zeit gekostet hätten. | Die Kriterien wurden mit KI geschrieben. Wir haben sie geprüft und mit unserem Projektstand abgeglichen. Ob eine Story erledigt ist, haben wir selbst im Review entschieden. |
+| Sprint 1: 07.12.2026 | Akzeptanzkriterien schreiben | Bitte um Akzeptanzkriterien für alle User Stories | Fertige Kriterien für US01 bis US21 | Die Kriterien für alle User Stories, die wir ins Product Backlog aufgenommen haben | Zu aufwendige Kriterien, die zu viel Zeit gekostet hätten. | Die Kriterien wurden mit KI geschrieben. Wir haben sie geprüft und mit unserem Projektstand abgeglichen. Ob eine Story erledigt ist, haben wir selbst im Review entschieden. |
 
 ---
 
